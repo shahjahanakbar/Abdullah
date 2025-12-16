@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediCare - Book Appointment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Medi<span>Care</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                    <a href="appointment.html" class="btn btn-appointment">Book Appointment</a>
+                    <div class="btn-group ms-2" id="lang-toggle" role="group" aria-label="Language toggle">
+                        <button class="btn btn-outline-secondary btn-sm" data-lang="en">EN</button>
+                        <button class="btn btn-outline-secondary btn-sm" data-lang="ur">اردو</button>
+                    </div>
+                </div>
+        </div>
+    </nav>
+
+    <section class="section-padding mt-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow border-0">
+                        <div class="card-body p-5">
+                            <div class="section-title text-center">
+                                <h2>Book an Appointment</h2>
+                                <p>Fill out the form below and our Pakistan support team will confirm your booking. We also provide telemedicine for remote areas.</p>
+                            </div>
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="name" placeholder="Your Name" required data-i18n-placeholder="appointment.name.placeholder">
+                                            <label for="name" data-i18n-key="appointment.name.label">Your Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="email" class="form-control" id="email" placeholder="Your Email" required data-i18n-placeholder="appointment.email.placeholder">
+                                            <label for="email" data-i18n-key="appointment.email.label">Your Email</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="tel" class="form-control" id="phone" placeholder="Your Phone" required data-i18n-placeholder="appointment.phone.placeholder">
+                                            <label for="phone" data-i18n-key="appointment.phone.label">Your Phone</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="date" class="form-control" id="date" required>
+                                            <label for="date" data-i18n-key="appointment.date.label">Appointment Date</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <select class="form-select" id="department" data-i18n-placeholder="appointment.department.placeholder">
+                                                <option selected>Select Department</option>
+                                                <option value="1">Cardiology</option>
+                                                <option value="2">Neurology</option>
+                                                <option value="3">Pediatrics</option>
+                                                <option value="4">Maternal & Child Health</option>
+                                            </select>
+                                            <label for="department" data-i18n-key="appointment.department.label">Department</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <select class="form-select" id="doctor" data-i18n-placeholder="appointment.doctor.placeholder">
+                                                <option selected>Select Doctor</option>
+                                                <option value="1">Dr. Ahmed Khan</option>
+                                                <option value="2">Dr. Ayesha Siddiqui</option>
+                                                <option value="3">Dr. Bilal Hussain</option>
+                                            </select>
+                                            <label for="doctor" data-i18n-key="appointment.doctor.label">Doctor</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <select class="form-select" id="language">
+                                                <option selected>Preferred Language</option>
+                                                <option value="en">English</option>
+                                                <option value="ur">Urdu</option>
+                                            </select>
+                                            <label for="language" data-i18n-key="appointment.language.label">Preferred Language</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-floating">
+                                            <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 100px" data-i18n-placeholder="appointment.message.placeholder"></textarea>
+                                            <label for="message" data-i18n-key="appointment.message.label">Additional Message (Optional)</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 text-center mt-4">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill" data-i18n-key="appointment.submit">Make an Appointment</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="text-center py-4"><div class="container">&copy; 2025 MediCare Pakistan</div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/lang.js"></script>
+</body>
+</html>

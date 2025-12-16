@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MediCare - Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Medi<span>Care</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="appointment.html" class="btn btn-appointment">Book Appointment</a>
+                <div class="btn-group ms-2" id="lang-toggle" role="group" aria-label="Language toggle">
+                    <button class="btn btn-outline-secondary btn-sm" data-lang="en">EN</button>
+                    <button class="btn btn-outline-secondary btn-sm" data-lang="ur">اردو</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mt-5 pt-5">
+        <!-- Map centered roughly on Lahore, Pakistan -->
+        <iframe style="border:0; width: 100%; height: 350px;" src="https://maps.google.com/maps?q=31.5204,74.3587&z=12&output=embed" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="icon-box mb-4">
+                        <i class="fas fa-map-marker-alt text-primary fa-2x mb-3"></i>
+                        <h4 data-i18n-key="contact.location.title">Location:</h4>
+                        <p>G-10/4, Islamabad, Pakistan</p>
+                    </div>
+                    <div class="icon-box mb-4">
+                        <i class="fas fa-envelope text-primary fa-2x mb-3"></i>
+                        <h4>Email:</h4>
+                        <p>info@medicare.pk</p>
+                    </div>
+                    <div class="icon-box mb-4">
+                        <i class="fas fa-phone text-primary fa-2x mb-3"></i>
+                        <h4>Call:</h4>
+                        <p>+92 51 2345 678</p>
+                    </div>
+                </div>
+
+                    <div class="col-lg-8">
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name" data-i18n-placeholder="contact.name.placeholder">
+                                    <label for="name" data-i18n-key="contact.name.label">Your Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email" data-i18n-placeholder="contact.email.placeholder">
+                                    <label for="email" data-i18n-key="contact.email.label">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject" data-i18n-placeholder="contact.subject.placeholder">
+                                    <label for="subject" data-i18n-key="contact.subject.label">Subject</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Message" id="message" style="height: 150px" data-i18n-placeholder="contact.message.placeholder"></textarea>
+                                    <label for="message" data-i18n-key="contact.message.label">Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary rounded-pill px-5 py-2" data-i18n-key="contact.send">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="text-center py-4"><div class="container">&copy; 2025 MediCare Pakistan</div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/lang.js"></script>
+</body>
+</html>

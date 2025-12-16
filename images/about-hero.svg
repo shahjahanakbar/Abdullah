@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#eaf6f1"/>
+      <stop offset="1" stop-color="#f3f8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)" rx="16"/>
+  <g transform="translate(60,60)" fill="#0e2240" opacity="0.9">
+    <rect x="520" y="70" width="360" height="380" rx="18"/>
+    <circle cx="720" cy="120" r="60" fill="#0ea06b"/>
+  </g>
+  <text x="80" y="200" font-family="Montserrat, sans-serif" font-size="36" fill="#123">MediCare — Trusted care for every family</text>
+  <text x="80" y="260" font-family="Inter, sans-serif" font-size="18" fill="#345">Hospitals, clinics and telemedicine across Pakistan</text>
+</svg>
